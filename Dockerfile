@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM chainguard/node@sha256:a456d3b6566fab350837b6ea487a00261b297da744ea96ccd73ab8d7e0b98ff5 as build
+FROM chainguard/node@sha256:7cd060aa046702da869311ee1e03489472f985498a810ccd2bd5d926215ce21c as build
 
 WORKDIR /app
 
@@ -10,7 +10,7 @@ RUN npm ci --production
 COPY . .
 
 
-FROM chainguard/node@sha256:a456d3b6566fab350837b6ea487a00261b297da744ea96ccd73ab8d7e0b98ff5 as release
+FROM chainguard/node@sha256:7cd060aa046702da869311ee1e03489472f985498a810ccd2bd5d926215ce21c as release
 
 # Switch to non-root user uid=65532(node)
 USER node
