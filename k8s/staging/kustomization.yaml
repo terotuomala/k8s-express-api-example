@@ -26,4 +26,4 @@ configMapGenerator:
 images:
 - name: IMAGE_NAME
   newName: ghcr.io/terotuomala/api
-  newTag: 06063e860e266638395e50c98a69f0355c04356b
+  newTag: 78141d1fb1b8a82e3352597bce2f558ec0cac8e3
